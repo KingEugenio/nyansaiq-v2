@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* High Density Theme Custom Theme Mapping */
+  --color-emerald-50: #f8fafc;
+  --color-emerald-100: #eef2ff;
+  --color-emerald-200: #c7d2fe;
+  --color-emerald-300: #a5b4fc;
+  --color-emerald-400: #818cf8;
+  --color-emerald-500: #6366f1; /* Indigo 500 */
+  --color-emerald-600: #4f46e5; /* Indigo 600 */
+  --color-emerald-700: #6366f1; /* Indigo Accent */
+  --color-emerald-800: #1e293b; /* Slate 800 */
+  --color-emerald-900: #0f172a; /* Slate 900 */
+  --color-emerald-950: #0f172a; /* Slate 900 */
+
+  --color-amber-50: #fffbeb;
+  --color-amber-100: #fef3c7;
+  --color-amber-200: #fde68a;
+  --color-amber-300: #a5b4fc;
+  --color-amber-400: #6366f1; /* Primary Accent */
+  --color-amber-500: #4f46e5;
+  --color-amber-600: #4338ca;
+  --color-amber-700: #3730a3;
+  --color-amber-800: #1e1b4b;
+  --color-amber-900: #0f172a;
+  --color-amber-950: #0f172a;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-[#f8fafc] text-[#1e293b] transition-colors duration-200;
+  }
+}
+
+/* High Density Specific Utilities & Accessibility Overrides */
+.bg-amber-400,
+.bg-amber-500,
+.bg-amber-600,
+.bg-emerald-700,
+.bg-emerald-800 {
+  color: #ffffff !important;
+}
+
+.bg-amber-400 svg,
+.bg-amber-500 svg,
+.bg-amber-600 svg,
+.bg-emerald-700 svg,
+.bg-emerald-800 svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+.bg-amber-400 .text-emerald-950,
+.bg-amber-400.text-emerald-950,
+.text-emerald-950.bg-amber-400 {
+  color: #ffffff !important;
+}
+
+/* Ensure clean contrast for the school tenant logo inside top bar */
+.w-12.h-12.bg-amber-400.text-emerald-950 {
+  background-color: #6366f1 !important;
+  color: #ffffff !important;
+}
+
+/* Premium micro-shadows & borders for a dense high-quality feel */
+.bg-white {
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px -1px rgba(15, 23, 42, 0.05) !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* Compact tag badge styling */
+.ai-badge {
+  background: #eef2ff;
+  color: #6366f1;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+}
+
+.tag {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+}
+
+.tag-amber {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.tag-blue {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.tag-red {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* High density table rows */
+th, td {
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+}
+
+/* Fine tuning the range inputs, focus rings and details */
+input:focus, select:focus, textarea:focus {
+  border-color: #6366f1 !important;
+  --tw-ring-color: #6366f1 !important;
+}
+
